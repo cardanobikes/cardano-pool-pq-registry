@@ -1,0 +1,6 @@
+cardano-pool-pq-registry
+Copyright 2026 cardanochest
+
+vectors/rfc8554-appendix-f.json: test cases from RFC 8554 appendix F, as extracted in improve.blue's
+aiken-lms challenge (Ryun1/improve.blue, Apache-2.0).
+vectors/slh-dsa-acvp.json: two cases from NIST ACVP-Server, as collected in improve.blue's plutus-slh-dsa challenge.

@@ -1,0 +1,155 @@
+{
+ "about": "What a resolver must conclude from records.json, reading the named records in the given order.",
+ "chains": {
+  "A_history": {
+   "order": [
+    "a0",
+    "a0_forged",
+    "a1_wrong_next",
+    "a1_wrong_prev",
+    "a2_skip",
+    "update_without_signature",
+    "a1",
+    "a0",
+    "a0_forged",
+    "a2",
+    "a1",
+    "a2"
+   ],
+   "accepted": [
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    false,
+    false,
+    true,
+    false,
+    false
+   ],
+   "pools": {
+    "5e99c717fc7a2c3fbec9a87b56951ce669425ec5c6d7c8b4963f087e": {
+     "sequence": 2,
+     "algorithm": "SLH-DSA-SHA2-128s",
+     "key_hash": "dfb24ae32adde490cf2f72024b638c4fdf6875a80913bc44563987d0724811cb",
+     "key": "4849cf46bcfd3fbb536231d16089696b5d4907d1bf8b1c8d6175ed17c0bb6ead",
+     "proof": false,
+     "first": "a0",
+     "at": "a2"
+    }
+   }
+  },
+  "B_commit_then_reveal": {
+   "order": [
+    "b1",
+    "b0",
+    "b1_no_old_key",
+    "b1_other_old_key",
+    "bad_cold_signature",
+    "b1",
+    "b0"
+   ],
+   "accepted": [
+    false,
+    true,
+    false,
+    false,
+    false,
+    true,
+    false
+   ],
+   "pools": {
+    "07226ec5811e76f61ce32733e5d0b73da90f3641c2a1145aa1d91933": {
+     "sequence": 1,
+     "algorithm": "SLH-DSA-SHA2-128s",
+     "key_hash": "dfb24ae32adde490cf2f72024b638c4fdf6875a80913bc44563987d0724811cb",
+     "key": "4849cf46bcfd3fbb536231d16089696b5d4907d1bf8b1c8d6175ed17c0bb6ead",
+     "proof": false,
+     "first": "b0",
+     "at": "b1"
+    }
+   }
+  },
+  "forger_first": {
+   "order": [
+    "a0_forged",
+    "a0",
+    "a1"
+   ],
+   "accepted": [
+    true,
+    false,
+    false
+   ],
+   "pools": {
+    "5e99c717fc7a2c3fbec9a87b56951ce669425ec5c6d7c8b4963f087e": {
+     "sequence": 0,
+     "algorithm": "SLH-DSA-SHA2-128s",
+     "key_hash": "dfb24ae32adde490cf2f72024b638c4fdf6875a80913bc44563987d0724811cb",
+     "key": "4849cf46bcfd3fbb536231d16089696b5d4907d1bf8b1c8d6175ed17c0bb6ead",
+     "proof": true,
+     "first": "a0_forged",
+     "at": "a0_forged"
+    }
+   }
+  },
+  "two_pools": {
+   "order": [
+    "b0",
+    "a0",
+    "b1",
+    "a1",
+    "a2",
+    "other_network"
+   ],
+   "accepted": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+   ],
+   "pools": {
+    "07226ec5811e76f61ce32733e5d0b73da90f3641c2a1145aa1d91933": {
+     "sequence": 1,
+     "algorithm": "SLH-DSA-SHA2-128s",
+     "key_hash": "dfb24ae32adde490cf2f72024b638c4fdf6875a80913bc44563987d0724811cb",
+     "key": "4849cf46bcfd3fbb536231d16089696b5d4907d1bf8b1c8d6175ed17c0bb6ead",
+     "proof": false,
+     "first": "b0",
+     "at": "b1"
+    },
+    "5e99c717fc7a2c3fbec9a87b56951ce669425ec5c6d7c8b4963f087e": {
+     "sequence": 2,
+     "algorithm": "SLH-DSA-SHA2-128s",
+     "key_hash": "dfb24ae32adde490cf2f72024b638c4fdf6875a80913bc44563987d0724811cb",
+     "key": "4849cf46bcfd3fbb536231d16089696b5d4907d1bf8b1c8d6175ed17c0bb6ead",
+     "proof": false,
+     "first": "a0",
+     "at": "a2"
+    }
+   }
+  },
+  "nothing_valid": {
+   "order": [
+    "a1",
+    "a2",
+    "b1",
+    "bad_cold_signature",
+    "unknown_algorithm"
+   ],
+   "accepted": [
+    false,
+    false,
+    false,
+    false,
+    false
+   ],
+   "pools": {}
+  }
+ }
+}
