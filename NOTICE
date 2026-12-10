@@ -1,5 +1,5 @@
 cardano-pool-pq-registry
-Copyright 2026 cardanochest
+Copyright 2026 cardanobikes
 
 vectors/rfc8554-appendix-f.json: test cases from RFC 8554 appendix F, as extracted in improve.blue's
 aiken-lms challenge (Ryun1/improve.blue, Apache-2.0).
